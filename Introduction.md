@@ -6,11 +6,7 @@ The scope of LEAF is limited to the implementation of a query, processing, visua
 
 The scope of this WIKI is to document the LEAF-Toolbox in terms of its general design philosophy and requirements, its user interface, its code implementation, its known features and limitations, and its revision history.  Readers interested in the planned LEAF Toolbox system design should refer to Fernandes, 2020.  The current implementation of the Toolbox differs somewhat from this design given the constraints of GEE and the expertise of the development team.
 
-Most importantly, LEAF is open source software released under the Government of Canada's Open Science directive as being completely free and open to cite, use, modify or distribute for any scientific purpose.  We only ask the users cite the contributors to the software as:
 
-LEAF-Toolbox Project, 2020, "LEAF Toolbox", originated by Richard Fernandes, Canada Centre for Remote Sensing, DOI xx.
-
-Members of the Project to date include
 
 
 
