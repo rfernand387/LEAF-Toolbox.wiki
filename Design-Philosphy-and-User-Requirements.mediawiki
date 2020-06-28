@@ -1,7 +1,7 @@
 The original system design for LEAF was produced without reference to specific analysis ready datasets or computing platforms (Fernandes, 2020).
 LEAF implements most aspects of this design  although the interface is limited to the functionality provided by the GEE server.  Considering that LEAF is now closely tied to this server this section provides a revised system design given this posterior knowledge.  
 
-# Constraints
+==Constraints==
 
 {| class="wikitable"
 |-
@@ -42,7 +42,7 @@ LEAF implements most aspects of this design  although the interface is limited t
 | Use of GEE server only within Chrome browser.  Supporting functions using python scripts with open source code.
 |}
 
-# Criteria
+==Criteria==
 {| class="wikitable"
 |- 
 | Ability to use L1 data (e.g. S2 MSI missing L2 data <2019).
