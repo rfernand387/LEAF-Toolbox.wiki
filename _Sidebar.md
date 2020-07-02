@@ -1,5 +1,9 @@
-[1. Abstract](https://github.com/rfernand387/LEAF-Toolbox/wiki/Abstract) 
-[2. Introduction](https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction) 
-[3.  Design Philosophy and User Requirements](https://github.com/rfernand387/LEAF-Toolbox/wiki/https://github.com/rfernand387/LEAF-Toolbox/wiki/Design-Philosphy-and-User-Requirements) 
-[4. Operation](https://github.com/rfernand387/LEAF-Toolbox/wiki/Operation)
-[5. Optional Functionality ](https://github.com/rfernand387/LEAF-Toolbox/wiki/Optional-Functionality) 
+[1. Abstract](https://github.com/rfernand387/LEAF-Toolbox/wiki/Abstract)  
+
+[2. Introduction](https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction)  
+
+[3.  Design Philosophy and User Requirements](https://github.com/rfernand387/LEAF-Toolbox/wiki/https://github.com/rfernand387/LEAF-Toolbox/wiki/Design-Philosphy-and-User-Requirements)  
+
+[4. Operation](https://github.com/rfernand387/LEAF-Toolbox/wiki/Operation) 
+
+[5. Optional Functionality ](https://github.com/rfernand387/LEAF-Toolbox/wiki/Optional-Functionality)  
