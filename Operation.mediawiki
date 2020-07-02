@@ -16,9 +16,11 @@ This section describes how users can interact with LEAF to visualize and export 
 
 ###Get a Google account.
 ###Register the account with GEE.
-###Start Chrome, log into your Google account and navigate to the code editor:
-###If you want to use GEE polygon features a GEE feature collection of polygons is accessible with read permissions as an asset (e.g. try to import it into the code editor).  See Section xx to create a feature collection.
-###Load the desired LEAF-Toolbox script into the code editor: https://code.earthengine.google.com/.
+###Start Chrome, log into your Google account and navigate to the code editor:https://code.earthengine.google.com/
+###If you want to use GEE polygon features a GEE feature collection of polygons is accessible with read permissions as an asset (e.g. try to import it into the code editor).  See Section 5 to create a feature collection.
+###Load the desired LEAF-Toolbox script into the code editor: 
+####SL2P: https://code.earthengine.google.com/?scriptPath=users%2Frfernand387%2FLEAF-Toolbox%3ALEAF-Toolbox-SL2P . 
+####CCRS: https://code.earthengine.google.com/?scriptPath=users%2Frfernand387%2FLEAF-Toolbox%3ALEAF-Toolbox-CCRS .  
 ###Load the desired feature collection into the script using the GEE Asset UI.  It should have a default name "table".  
 ###If the feature collection has multiple polygons note the feature number, N, of the polygon to be mapped by examining the feature collection within the GEE Asset UI.
 ###Edit the first code line in the LEAF-Toolbox script so that the variable featureNumber = N.
@@ -41,15 +43,18 @@ This section describes how users can interact with LEAF to visualize and export 
 #'''Visualize the image collection.'''  Only variable values within the ROI are displayed.  LEAF begins by visualizing the current "reflectance" of the first found in th input image in the filtered collection sorted in chronological order.  Users can visualize variables from the currently selected input image or a mosaic product based on all input images.  For the latter select "all images".  The mosaic is currently defined as the unmasked product value closest in date to the mid-point of the filtered date range.  It is advisable to rescale layers in the EE Map display.
 
 
-##For a reflectance the visualization layers are:
+##Irrespective of producct visualization includes two default layers:
+###Partition: The map used to partition algorithms.  Currrently North American Land Cover 2015 or Copernicus Global Land Cover 2015 otherwise.
+###Date: The date of the mapped pixel.
 
-###
-###
-###
-###
-###
+##For a reflectance the other visualization layers default to Red, Greeb and Blue surface reflectance but can be edited in the Map widnow.
 
 ##For other variables the visualization layers are:
+###Index:The network selected for retrieving the parameter.
+###Code: Quality control code.
+###Estimate: estimated parameter
+###Uncertainty: standard error of estimate
+
 
 
 #'''Select the variable to process.''' The visualization will automatically update.  Only this variable can be currently exported.
