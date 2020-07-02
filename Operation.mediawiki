@@ -18,9 +18,8 @@ This section describes how users can interact with LEAF to visualize and export 
 ###Register the account with GEE.
 ###Start Chrome, log into your Google account and navigate to the code editor:
 ###If you want to use GEE polygon features a GEE feature collection of polygons is accessible with read permissions as an asset (e.g. try to import it into the code editor).  See Section xx to create a feature collection.
-###Load the desired LEAF-Toolbox script into the code editor.
-###Delete any existing "table" feature collection. 
-###Load the desired feature collection into the script using the GEE Asset UI.  It should have a default name "table".  If not, edit the name to read "table".
+###Load the desired LEAF-Toolbox script into the code editor: https://code.earthengine.google.com/.
+###Load the desired feature collection into the script using the GEE Asset UI.  It should have a default name "table".  
 ###If the feature collection has multiple polygons note the feature number, N, of the polygon to be mapped by examining the feature collection within the GEE Asset UI.
 ###Edit the first code line in the LEAF-Toolbox script so that the variable featureNumber = N.
 
