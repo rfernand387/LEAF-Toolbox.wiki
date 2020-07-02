@@ -10,11 +10,11 @@ This section describes how users can interact with LEAF to visualize and export 
 
 #'''Determine your region of interest (ROI).  '''
 
-## ROI can be defined using either the current GEE map view or  upper left and low right latitude and longitude or corner points.  In this case LEAF can be executed by navigating to the appropriate app within Google Chrome or using the GEE code editor.  Skip to Step 3.
+## ROI defined using either the current GEE map view or  upper left and low right latitude and longitude or corner points.  In this case LEAF can be executed by navigating to the appropriate app within Google Chrome or using the GEE code editor.  Skip to Step 3.
 
 ##ROI defined using an predefined or interactively defined collection of GEE polygon features.  In this case LEAF must be executed within the GEE code editor.  
 
-###Get a Google account with access to a Google Drive of sufficient space to hold planned outputs.
+###Get a Google account.
 ###Register the account with GEE.
 ###Start Chrome, log into your Google account and navigate to the code editor:
 ###If you want to use GEE polygon features a GEE feature collection of polygons is accessible with read permissions as an asset (e.g. try to import it into the code editor).  See Section xx to create a feature collection.
