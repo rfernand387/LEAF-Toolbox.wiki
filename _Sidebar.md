@@ -2,7 +2,7 @@
 
 [2. Introduction](https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction)  
 
-[3.  Design Philosophy and User Requirements](https://github.com/rfernand387/LEAF-Toolbox/wiki/https://github.com/rfernand387/LEAF-Toolbox/wiki/Design-Philosphy-and-User-Requirements)  
+[3.  Design Philosophy and User Requirements](https://github.com/rfernand387/LEAF-Toolbox/wiki/Design-Philosphy-and-User-Requirements)  
 
 [4. Operation](https://github.com/rfernand387/LEAF-Toolbox/wiki/Operation) 
 
