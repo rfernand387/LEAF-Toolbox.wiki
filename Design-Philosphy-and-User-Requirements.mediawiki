@@ -44,10 +44,13 @@ LEAF implements most aspects of this design  although the interface is limited t
 
 ==Criteria==
 {| class="wikitable"
+|-
+! Criteria
+! Solution
 |- 
 | Ability to use L1 data (e.g. S2 MSI missing L2 data <2019).
-| Offline function to process and upload L2 data to a GEE collection.  Algorithms tuned for L1 ingest (will require GEE implementations of L1 cloudmasking.  
-| -
+| Offline function to process and upload L2 data to a GEE collection.  
+|-
 | Processing and visualization speed.
 | Use only server side algorithms for tasks mapped over multiple granules.
 |-
