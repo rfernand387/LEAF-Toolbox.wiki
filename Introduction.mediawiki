@@ -3,9 +3,6 @@ Intergovernmental (e.g. Global Climate Observing System, GCOS) and scientific (e
 {|class="wikitable"
 |-
 ! Variable
-| Definition
-| Units
-|-
 | RHO_surf
 | ALBEDO
 | CCC
@@ -14,6 +11,7 @@ Intergovernmental (e.g. Global Climate Observing System, GCOS) and scientific (e
 | FCOVER
 | LAI
 |-
+| Definition
 | Surface reflectance (at local overpass time)
 | Black sky albedo (at local overpass time)
 | Canopy chlorophyll content
@@ -22,6 +20,7 @@ Intergovernmental (e.g. Global Climate Observing System, GCOS) and scientific (e
 | fraction canopy cover (vertical)
 | leaf area index (half total green foliage area per unit horizontal ground area)
 |-
+| Units
 | Ratio 
 | Ratio
 | gm-2
