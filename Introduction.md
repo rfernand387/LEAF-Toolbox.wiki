@@ -1,10 +1,9 @@
 Intergovernmental (e.g. Global Climate Observing System, GCOS) and scientific (e.g. the Landsat Science Team, the Sentinel SEN4SCI expert group, the Copernicus Global Land Service) panels have identified the need for systematic global mapping of Essential Climate Variables and Essential Biodiversity Variables related to vegetation quantity and status.  Free and open systematically acquired and processed medium resolution (10m-100m) satellite data records, including sensors on the Landsat and Sentinel 2 satellites, have been identified by these panels as having potential for meeting user requirements for some of these variables (Table 1). 
 
-{| class="Table 1"
+{
 |-
 ! Variable
-! Name
-! Definition
+| Definition
 | Units
 |-
 | RHO_surf
