@@ -5,7 +5,7 @@ Canada Centre for Remote Sensing,
 Government of Canada 
 
 ==To Run LEAF==
-#Earth Engine Code Editor (full functionality). [https://code.earthengine.google.com/users/rfernand387/FLEAF-Toolbox/LEAF-Toolbox-SL2P]
+#Earth Engine [https://code.earthengine.google.com/users/rfernand387/LEAF-Toolbox/LEAF-Toolbox-SL2P]
 #Chrome Browser (region of interest specified by bounding box or view extents only). [https://rfernand387.users.earthengine.app/view/leaf-toolbox]
 
 
