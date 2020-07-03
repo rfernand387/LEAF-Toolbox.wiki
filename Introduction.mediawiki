@@ -7,7 +7,7 @@ Table 1.  Mapped variables.
 | Definition
 |Units
 |-
-| RHO_surf
+| Surface_Reflectance
 | Surface reflectance (at local overpass time)
 | Ratio 
 |-
