@@ -1,5 +1,7 @@
 [Brown, L., Otogu, B. Dash, J., 2019.  Estimating Forest Leaf Area Index and Canopy Chlorophyll Content with Sentinel-2: An Evaluation of Two Hybrid Retrieval Algorithms.  Remote Sensing]( https://www.mdpi.com/2072-4292/11/15/1752/htm)
 
+[Buchhorn, M. ; Smets, B. ; Bertels, L. ; Lesiv, M. ; Tsendbazar, N. - E. ; Herold, M. ; Fritz, S. Copernicus Global Land Service: Land Cover 100m: epoch 2015: Globe. Dataset of the global component of the Copernicus Land Monitoring Service 2019. DOI 10.5281/zenodo.3243509](https://www.google.com/url?client=internal-element-cse&cx=005326727925058575645:u2hfjb_gpuk&q=https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_Landcover_100m_Proba-V_Global&sa=U&ved=2ahUKEwjSx7mJgc3qAhVWoHIEHXg1DHUQFjAAegQIABAB&usg=AOvVaw1NOlrwgw5yHJT2EhVAh8tG)
+
 [Djamai, N.; Fernandes, R.; Weiss, M.; McNairn, H.; Goïta, K. Validation of the Sentinel Simplified Level 2 Product Prototype Processor (SL2P) for mapping cropland biophysical variables using Sentinel-2/MSI and Landsat-8/OLI data. Remote Sens. Environ. 2019, 225, 416–430.](https://www.researchgate.net/profile/Najib_Djamai/publication/332118786_Validation_of_the_Sentinel_Simplified_Level_2_Product_Prototype_Processor_SL2P_for_mapping_cropland_biophysical_variables_using_Sentinel-2MSI_and_Landsat-8OLI_data/links/5ca2126192851cf0aea5e156/Validation-of-the-Sentinel-Simplified-Level-2-Product-Prototype-Processor-SL2P-for-mapping-cropland-biophysical-variables-using-Sentinel-2-MSI-and-Landsat-8-OLI-data.pdf)
 
 
@@ -7,5 +9,6 @@ Fernandes, Richard.  2020a.  LEAF Toolbox User Requirements.  Geomatics Canada, 
 
 Fernandes, Richard.  2020b.  LEAF Toolbox System Design.  Geomatics Canada, Open File xx.
 
+[Homer](http://www.cec.org/tools-and-resources/map-files/land-cover-30m-2015-landsat-and-rapideye)
 [Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v1.1.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf) 
 
