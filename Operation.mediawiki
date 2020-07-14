@@ -11,18 +11,7 @@ This section describes how users can interact with LEAF to visualize and export 
 
 ## ROI defined using either the current GEE map view or  upper left and low right latitude and longitude or corner points.  In this case LEAF can be executed by navigating to the appropriate app within Google Chrome or using the GEE code editor.  Skip to Step 3.
 
-##ROI defined using an predefined or interactively defined collection of GEE polygon features.  In this case LEAF must be executed within the GEE code editor.  
-
-###Get a Google account.
-###Register the account with GEE.
-###Start Chrome, log into your Google account and navigate to the code editor:https://code.earthengine.google.com/
-###If you want to use GEE polygon features a GEE feature collection of polygons is accessible with read permissions as an asset (e.g. try to import it into the code editor).  See Section 5 to create a feature collection.
-###Load the desired LEAF-Toolbox script into the code editor: 
-####SL2P: https://code.earthengine.google.com/?scriptPath=users%2Frfernand387%2FLEAF-Toolbox%3ALEAF-Toolbox-SL2P . 
-####CCRS: https://code.earthengine.google.com/?scriptPath=users%2Frfernand387%2FLEAF-Toolbox%3ALEAF-Toolbox-CCRS .  
-###Load the desired feature collection into the script using the GEE Asset UI.  It should have a default name "table".  
-###If the feature collection has multiple polygons note the feature number, N, of the polygon to be mapped by examining the feature collection within the GEE Asset UI.
-###Edit the first code line in the LEAF-Toolbox script so that the variable featureNumber = N.
+##ROI defined using an predefined or interactively defined collection of GEE polygon features.  In this case LEAF must be executed within the GEE code editor.  See [[Optional Functionality| here]] for details.
 
 #'''Execute the LEAF-Toolbox either as a GEE app or in the GEE code editor.'''
 
