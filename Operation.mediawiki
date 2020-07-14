@@ -35,7 +35,7 @@ This section describes how users can interact with LEAF to visualize and export 
 
 ##Select "Apply Filters".  You should see a message "Filtering" beside "Apply Filters" button.
 ##When filtering is complete:
-###The "Filtering" message should dissapear and the IF of the first image (if any) in the collection should be displayed in the xx pull-down menu.
+###The "Filtering" message should dissapear and the IF of the first image (if any) in the collection should be displayed in the "Select product" pull-down menu.
 ###The EE Console should report "Found Product Granules" followed by an image collection of found granules.  This is limited to a maximum of 5000 granules.
 ###The EE Map display will show the first processed product granule within the ROI (this may be small or non-existent if there is no unmasked pixel from that product inthe ROI).
 ###The EE Console will then report "Displayed Granules" followed by a single image collection corresponding to the displayed product granule.
