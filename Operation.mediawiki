@@ -57,13 +57,13 @@ This section describes how users can interact with LEAF to visualize and export 
 
 #'''Export Results to Drive'''  The selected variables mapped within the ROI will be exported to the Google Drive of the current account.  Individual image products will be named with prefix corresponding to the input image and suffix corresponding to the "Variable".  Mosaic products will be named with a prefix corresponding to the collection followed by the start date in days since January 1, 1970, the end date in days since January 1, 1970 and a suffix corresponding to the "Variable".  Users should note there is no unique spatial naming convention for mosaics.
 
-##Select "Image by Image" to export all Products within the ROI for each input image in the image collection.  If you want to export products correspond to entire input images ensure the ROI exceeds the image bouds.
-##Select "Full Map Mosaic" to export a product corresponding to a mosaic (see 3.xx) over the ROI.  Note that if "All Images" is not selected in xx then the mosaic will only have one input image corresponding to the image selected for visualization.
+##Select "Image by Image" to export all Products within the ROI for each input image in the image collection.  If you want to export products correspond to entire input images ensure the ROI exceeds the image bounds.
+##Select "Full Map Mosaic" to export a product corresponding to a mosaic over the ROI with pixels corresponding to product values from the image nearest to the midpoint date of the filtered interval.  Note that if "All Images" is not selected then the mosaic will only have one input image corresponding to the image selected for visualization.
 ##Enter a name for the Directory for the exported data.  This is a convenience to speed up the export process later.
 ##Enter a maximum pixel size to export.  This should be greater than the size of the ROI in pixels at the desired export resolution (defaults to 20m for S2 and 30m for Landsat but can be changed)
 ##Select "Apply Export"
 ##A message "exporting" will appear in the EE Console for each output product image exported.  
-##After some time lag (<10minutes) a list of new export tasks will appear in the EE Tasks window.  
+##After some time lag (<10 minutes) a list of new export tasks will appear in the EE Tasks window.  
 ##Select "Run" for each task and press "Enter".  The task will export data within 1 minute (for small ROIs) to 1 hour (for ROIs up to 2 degrees by 2 degrees at 20m resolution).
 ##Check the export is present in the identified directory on the Google Drive.  I
 
