@@ -19,7 +19,6 @@
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
 |}
-
 ##Albedo
 {| class="wikitable"
 |-
@@ -36,7 +35,7 @@
 | Standard error of Albedo estimate
 |-
 | Quality Code
-| Binary flags
+| binary flags
 | Bit 0:In domain, Bit 1:In range
 |-
 | Date 
