@@ -9,6 +9,7 @@ Fernandes, Richard.  2020a.  LEAF Toolbox User Requirements.  Geomatics Canada, 
 
 Fernandes, Richard.  2020b.  LEAF Toolbox System Design.  Geomatics Canada, Open File xx.
 
-[Homer](http://www.cec.org/tools-and-resources/map-files/land-cover-30m-2015-landsat-and-rapideye)
+[Canada Centre for Remote Sensing (CCRS) et al., 2020.  2015 Land Cover of North America at 30 meters.  ](http://www.cec.org/tools-and-resources/map-files/land-cover-30m-2015-landsat-and-rapideye)
+
 [Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v1.1.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf) 
 
