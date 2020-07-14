@@ -5,8 +5,8 @@
 ! Description
 |-
 | Reflectance
-| ratio
-| Clear sky directional surface reflectance
+| Red, Green, Blue colour composite
+| Clear sky directional surface reflectance in band corresponding to colour
 |-
 | Date 
 | milliseconds since 1970/01/01
