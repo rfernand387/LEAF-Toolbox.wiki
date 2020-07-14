@@ -1,3 +1,5 @@
+One geotiff file is exported for either each input product or for the mosaic in the same projection as the input collection.  The spatial extent of the tile corresponds to a rectangular bounding box containing the ROI.  All outputs are masked outside the ROI.  Masked values are exported as 0.  
+
 Reflectance
  
 {| class="wikitable"
