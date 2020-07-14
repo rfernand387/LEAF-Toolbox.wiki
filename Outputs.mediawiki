@@ -1,5 +1,4 @@
 #Visualisation
-
 ##Reflectance
 {| class="wikitable"
 |-
@@ -46,7 +45,6 @@
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
 |}
-
 #Export
 {| class="wikitable"
 |-
