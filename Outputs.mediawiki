@@ -3,7 +3,7 @@ Mosaics of multiple images represent the unmasked (clear sky value) output neare
 
 #Visualization
 
-No data pixels show no displayed value for all layers except "Land Cover".
+No data pixels show no displayed value for all layers except "Land Cover" which is always mapped.
 
 ##Surface Reflectance
 {| class="wikitable" 
