@@ -1,4 +1,4 @@
-#Visualisation,
+#Visualisation
 #;Reflectance
 {| class="wikitable"
 |-
@@ -17,8 +17,8 @@
 | Land Cover
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
-|},
-Albedo
+|}
+#;Albedo
 {| class="wikitable"
 |-
 ! Layer
