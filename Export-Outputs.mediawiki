@@ -1,24 +1,18 @@
 One geotiff file is exported for either each input product or for the mosaic in the same projection as the input collection.  The spatial extent of the tile corresponds to a rectangular bounding box containing the ROI.  All outputs are masked outside the ROI.  Masked values are exported as 0.  
 
 Reflectance
+
+The geotiff file corresponds to all bands in the input collection together with the following additional bands:
  
 {| class="wikitable"
 |-
 ! Layer
 ! Units
 ! Description
-|-
-| Reflectance
-| ratio
-| Clear sky directional surface reflectance
-|-
+-
 | Date 
 | milliseconds since 1970/01/01
 | Measurement date
-|-
-| Land Cover
-| 19 class NALCMS 2015 Legend
-| Land cover circa 2015
 |} 
  
 {| class="wikitable"
