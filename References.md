@@ -5,9 +5,9 @@
 [Djamai, N.; Fernandes, R.; Weiss, M.; McNairn, H.; Goïta, K. Validation of the Sentinel Simplified Level 2 Product Prototype Processor (SL2P) for mapping cropland biophysical variables using Sentinel-2/MSI and Landsat-8/OLI data. Remote Sens. Environ. 2019, 225, 416–430.](https://www.researchgate.net/profile/Najib_Djamai/publication/332118786_Validation_of_the_Sentinel_Simplified_Level_2_Product_Prototype_Processor_SL2P_for_mapping_cropland_biophysical_variables_using_Sentinel-2MSI_and_Landsat-8OLI_data/links/5ca2126192851cf0aea5e156/Validation-of-the-Sentinel-Simplified-Level-2-Product-Prototype-Processor-SL2P-for-mapping-cropland-biophysical-variables-using-Sentinel-2-MSI-and-Landsat-8-OLI-data.pdf)
 
 
-[Fernandes, Richard.  2020a.  LEAF Toolbox User Requirements.  Geomatics Canada, Open File xx, DOI, xx](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20User%20Requirements.docx)
+[Fernandes, Richard.  2019a.  LEAF Toolbox User Requirements.  Geomatics Canada, Open File xx, DOI, xx](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20User%20Requirements.docx)
 
-[Fernandes, Richard.  2020b.  LEAF Toolbox Cloud Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Cloud%20Service%20System%20Design.docx)
+[Fernandes, Richard.  2019b.  LEAF Toolbox Cloud Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Cloud%20Service%20System%20Design.docx)
 
 [Canada Centre for Remote Sensing (CCRS) et al., 2020.  2015 Land Cover of North America at 30 meters.  ](http://www.cec.org/tools-and-resources/map-files/land-cover-30m-2015-landsat-and-rapideye)
 
