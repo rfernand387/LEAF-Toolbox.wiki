@@ -1,4 +1,4 @@
-Outputs are either via:
+Outputs can be for a single input image or a mosaic where each pixel corresponds to the output based on the clear sky measurement closest to the mid-poit of the  filtered temporal interval.  Information is outputs via:
 
 *[[Visualisation Outputs| Visualisation]]
-*[[Export Outputs|Export to Google Drive]]
+*[[Export Outputs|Export to Google Drive (Google Earth Engine platform only)]]
