@@ -44,3 +44,192 @@ Albedo
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
 |} 
+Albedo
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| Albedo
+| ratio
+| Black sky shortwave albedo at 10:30am local time
+|-
+| errorAlbedo
+| ratio
+| Standard error of Albedo estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
+fAPAR
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| fAPAR
+| 0-1
+| Fraction of absorbed clear sky PAR at 10:30am local time
+|-
+| errorfAPAR
+| ratio
+| Standard error of fAPAR estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
+fCOVER
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| fCOVER
+| 0-1
+| Fraction of nadir canopy cover
+|-
+| errorfCOVER
+| ratio
+| Standard error of fCOVER estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
+LAI
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| LAI
+| m2foliage/m2ground
+| Half the total green foliage area per horizontal ground area.
+|-
+| errorLAI
+| m2foliage/m2ground
+| Standard error of LAI estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
+CCC
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| CCC
+| g/m2
+| Canopy chorophyll A+B content
+|-
+| errorCCC
+| ratio
+| Standard error of CCC estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
+CWC
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| CWC
+| g/m2
+| Canopy water content
+|-
+| errorCWC
+| ratio
+| Standard error of CWC estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
+DASF
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| DASF
+| ratio
+| Directional area scattering factor for measurement illumination
+|-
+| errorDASF
+| ratio
+| Standard error of DASF estimate
+|-
+| Quality Code
+| binary flags
+| Bit 0:In domain, Bit 1:In range
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|} 
