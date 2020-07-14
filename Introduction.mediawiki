@@ -34,6 +34,10 @@ Table 1.  Mapped variables.
 | LAI
 | leaf area index (half total green foliage area per unit horizontal ground area)
 | m<sup>2</sup> foliage/m<sup>2</sup> ground
+|-
+| LAND COVER
+| Land cover based on a specified legend.
+| Legend categories
 |} 
 
 
