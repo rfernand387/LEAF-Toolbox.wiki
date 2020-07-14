@@ -41,11 +41,11 @@ This section describes how users can interact with LEAF to visualize and export 
 
 #'''Visualize the image collection.'''  Only variable values within the ROI are displayed.  LEAF begins by visualizing the current "reflectance" of the first found in th input image in the filtered collection sorted in chronological order.  Users can visualize variables from the currently selected input image or a mosaic product based on all input images.  For the latter select "all images".  The mosaic is currently defined as the unmasked product value closest in date to the mid-point of the filtered date range.  It is advisable to rescale layers in the EE Map display.
 
-##Irrespective of producct visualization includes two default layers:
-###Partition: The map used to partition algorithms.  Currrently North American Land Cover 2015 or Copernicus Global Land Cover 2015 otherwise.
+##Irrespective of prodcct visualization includes two default layers:
+###Partition: The map used to partition algorithms.  Currently North American Land Cover 2015 or Copernicus Global Land Cover 2015 otherwise.
 ###Date: The date of the mapped pixel.
 
-##For a reflectance the other visualization layers default to Red, Greeb and Blue surface reflectance but can be edited in the Map widnow.
+##For a reflectance the other visualization layers default to Red, Green and Blue surface reflectance but can be edited in the Map widnow.
 
 ##For other variables the visualization layers are:
 ###Index:The network selected for retrieving the parameter.
@@ -54,7 +54,7 @@ This section describes how users can interact with LEAF to visualize and export 
 ###Uncertainty: standard error of estimate
 
 #'''Select the variable to process.''' The visualization will automatically update.  Only this variable can be currently exported.
- 
+
 #'''Export Results to Drive'''  The selected variables mapped within the ROI will be exported to the Google Drive of the current account.  Individual image products will be named with prefix corresponding to the input image and suffix corresponding to the "Variable".  Mosaic products will be named with a prefix corresponding to the collection followed by the start date in days since January 1, 1970, the end date in days since January 1, 1970 and a suffix corresponding to the "Variable".  Users should note there is no unique spatial naming convention for mosaics.
 
 ##Select "Image by Image" to export all Products within the ROI for each input image in the image collection.  If you want to export products correspond to entire input images ensure the ROI exceeds the image bouds.
