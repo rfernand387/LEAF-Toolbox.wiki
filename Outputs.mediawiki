@@ -1,45 +1,43 @@
-Outputs from LEAF depend on the product, the destination of the results (visualization or export).
-Mosaics of multiple images represent the unmasked (clear sky value) output nearest in time to the midpoint of the filter temporal interval for each pixel.  Output is represented as no-data if there is no unmasked value.  
+#Visualisation
 
-#Visualization
-
-No data pixels show no displayed value for all layers except "Land Cover" which is always mapped.
-
-##Surface Reflectance
-{| class="wikitable" 
-|Layer
-|Description
-|Units
+##Reflectance
+{| class="wikitable"
 |-
-|Bread
-|Pie
-|xx
+! Layer
+! Units
+! Description
 |-
-|Butter
-|Ice cream
-|xx
+| Reflectance
+| ratio
+| Clear sky directional surface reflectance
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
 |}
-
-##Other Products
-{| class="wikitable" 
-|Layer
-|Description
-|Units
-|-
-|Bread
-|Pie
-|xx
-|-
-|Butter
-|Ice cream
-|xx
-|}
-
 
 #Export
+{| class="wikitable"
+|-
+! Layer
+! Units
+! Description
+|-
+| Reflectance
+| ratio
+| Clear sky directional surface reflectance
+|-
+| Date 
+| milliseconds since 1970/01/01
+| Measurement date
+|-
+| Land Cover
+| 19 class NALCMS 2015 Legend
+| Land cover circa 2015
+|}
 
-No data values are represented by the default "NO DATA" value (currently 0 but can be user specified as described [[Optional Functionality|here]] except for "LAND COVER" which is always mapped.
-
-##Surface Reflectance
-##Other Products
 
