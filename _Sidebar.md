@@ -6,7 +6,9 @@
 
 [4. Operation](https://github.com/rfernand387/LEAF-Toolbox/wiki/Operation) 
 
-[5. Optional Functionality ](https://github.com/rfernand387/LEAF-Toolbox/wiki/Optional-Functionality)  
+[5. Outputs](https://github.com/rfernand387/LEAF-Toolbox/wiki/Outputs) 
 
-[6. References ](https://github.com/rfernand387/LEAF-Toolbox/wiki/References)  
+[6. Optional Functionality ](https://github.com/rfernand387/LEAF-Toolbox/wiki/Optional-Functionality)  
+
+[7. References ](https://github.com/rfernand387/LEAF-Toolbox/wiki/References)  
 
