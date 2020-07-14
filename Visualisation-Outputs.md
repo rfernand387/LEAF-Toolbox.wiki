@@ -44,24 +44,3 @@ Albedo
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
 |} 
-
-Export
-{| class="wikitable"
-|-
-! Layer
-! Units
-! Description
-|-
-| Reflectance
-| ratio
-| Clear sky directional surface reflectance
-|-
-| Date 
-| milliseconds since 1970/01/01
-| Measurement date
-|-
-| Land Cover
-| 19 class NALCMS 2015 Legend
-| Land cover circa 2015
-|}
-
