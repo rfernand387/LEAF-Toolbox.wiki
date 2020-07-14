@@ -6,7 +6,7 @@ This section describes how users can interact with LEAF to visualize and export 
 
 ##LEAF-Toolbox-SL2P: The Simplified Level 2 Prototype Processor algorithms defined in Weiss and Baret (2016).  Note that these algorithms are not identical to the implementation in the SNAP Biophysical Processor due to code errors in the implementation of the SL2P processor in that application.  
 ##LEAF-Toolbox-CCRS: The CCRS regressions calibrated using the same radiative transfer model and code as SL2P but with landcover dependent regressions based on parameters typical of Canada.  These algorithms may also be more suitable for northern forest landscapes elsewhere.
- 
+
 #'''Determine your region of interest (ROI).  '''
 
 ## ROI defined using either the current GEE map view or  upper left and low right latitude and longitude or corner points.  In this case LEAF can be executed by navigating to the appropriate app within Google Chrome or using the GEE code editor.  Skip to Step 3.
@@ -38,7 +38,7 @@ This section describes how users can interact with LEAF to visualize and export 
 ###The EE Console should report "Found Product Granules" followed by an image collection of found granules.  This is limited to a maximum of 5000 granules.
 ###The EE Map display will show the first processed product granule within the ROI (this may be small or non-existent if there is no unmasked pixel from that product inthe ROI).
 ###The EE Console will then report "Displayed Granules" followed by a single image collection corresponding to the displayed product granule.
- 
+
 #'''Visualize the image collection.'''  Only variable values within the ROI are displayed.  LEAF begins by visualizing the current "reflectance" of the first found in th input image in the filtered collection sorted in chronological order.  Users can visualize variables from the currently selected input image or a mosaic product based on all input images.  For the latter select "all images".  The mosaic is currently defined as the unmasked product value closest in date to the mid-point of the filtered date range.  It is advisable to rescale layers in the EE Map display.
 
 ##Irrespective of producct visualization includes two default layers:
