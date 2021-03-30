@@ -19,7 +19,7 @@ The input data currently includes Google Earth Engine (GEE)Collections for Lands
 Regression algorithms are applied to produce estimates of biophysical parameter maps given data from the selected collection together with land cover .  Individual products or composites of either inputs or outputs can be visualized or exported to a Google Drive.  Both the regression algorithms and region of interest can be modified by the user prior to execution of the Toolbox.
 
 LEAF is open source software originally released under the Government of Canada's 
-[https://open.canada.ca/en/open-government-licence-canada|Open Government License]
+[https://open.canada.ca/en/open-government-licence-canada][Open Government License]
 
 LEAF-Toolbox Project, 2020, "LEAF Toolbox", Canada Centre for Remote Sensing, https://github.com/rfernand387/LEAF-Toolbox/wiki, DOI: 10.5281/zenodo.4321298.
  
