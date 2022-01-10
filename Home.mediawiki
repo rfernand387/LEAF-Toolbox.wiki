@@ -12,7 +12,16 @@ Government of Canada
 
 The LEAF-Toolbox is a Google Earth Engine application that produces Level 2 Vegetation Biophysical Products with associated uncertainty estimates from analysis ready medium (20m-30m) resolution satellite imagery. 
 
-The products include: Surface Reflectance, Black-Sky Shortwave Albedo, Fraction of Absorbed Photosynthetically Active Radation, Fraction Canopy Cover, Leaf Area Index, Canopy Chlorophyll Content, Canopy Water Content, Directional Area Scattering Factor and Land Cover.
+The products include: 
+
+#Surface Reflectance
+#Black-Sky Shortwave Albedo
+#Fraction of Absorbed Photosynthetically Active Radation
+#Fraction Canopy Cover
+#Leaf Area Index
+#Canopy Chlorophyll Content
+#Canopy Water Content
+#Directional Area Scattering Factor and Land Cover.
 
 The input data currently includes Google Earth Engine (GEE)Collections for Landsat 5 Thematic Mapper, Landsat 7 Enhanced Thematic Mapper Plus, Landsat 8 Operational Linear Imager and Sentinel 2A and 2B Multispectral Instrument surface reflectance including user defined collections.  Land cover consists of the North American Land Cover 2015 (30m) from the North American Land Cover Monitoring System and the Dynamic Land Cover Map for 2015 (100m) from Copernicus Global Land Service outside North America.
 
