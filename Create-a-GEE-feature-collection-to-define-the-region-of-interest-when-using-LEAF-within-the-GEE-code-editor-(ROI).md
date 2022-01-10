@@ -1,4 +1,4 @@
-'''Create a GEE feature collection to define the region of interest when using LEAF within the GEE code editor (ROI)'''.  Only one polygon can be processed at a time.
+Only one polygon can be processed at a time.
 
 #Create a GEE feature collection of polygons for the ROI by either:
 
