@@ -30,11 +30,11 @@ Reflectance products have all bands of the input collection followed by:
 | positive integer
 | Unique ID of network applied to pixel
 |-
-| error<Parameter>
+| error'Parameter'
 | see 
 | standard error of estimate of Parameter
 |-
-| <Parameter>
+| 'Parameter'
 | see
 | estimate of Parameter
 |} 
