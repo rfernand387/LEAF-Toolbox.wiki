@@ -15,7 +15,7 @@ Reflectance products have all bands of the input collection followed by:
 ! Description
 |-
 | Partition
-| NALCMS Legend
+| [[NALCMS Legend | http://http://www.cec.org/north-american-land-change-monitoring-system/ ]]
 | Measurement date
 |-
 | Date 
