@@ -1,0 +1,1 @@
+Some LEAF Toolbox operations may be enhanced by using a Google Cloud Platform (GCP) Virtual Machine (VM).  This page describes how to configure a Linux VM and optionally run LEAF-Toolbox with a Google Earth Engine service account that may have increased resources allocations.
