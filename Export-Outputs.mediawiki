@@ -14,8 +14,8 @@ Reflectance products have all bands of the input collection followed by:
 ! Units
 ! Description
 |-
-| Date 
-| milliseconds since 1970/01/01
+| Partition
+| [[North American Land Cover Monitoring System Legend|http://www.cec.org/north-american-land-change-monitoring-system/]
 | Measurement date
 |-
 | Date 
