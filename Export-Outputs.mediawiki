@@ -16,9 +16,25 @@ Reflectance products have all bands of the input collection followed by:
 |-
 | Partition
 | [[NALCMS Legend | http://www.cec.org/north-american-land-change-monitoring-system/ ]]
-| Measurement date
+| Partition used to select neural network
 |-
 | Date 
 | milliseconds since 1970/01/01
 | Measurement date
+|-
+| Quality Code
+| 0:valid else invalid
+| Valid retrieval indicator
+|-
+| Network  
+| positive integer
+| Unique ID of network applied to pixel
+|-
+| error<Parameter>
+| see 
+| standard error of estimate of Parameter
+|-
+| <Parameter>
+| see
+| estimate of Parameter
 |} 
