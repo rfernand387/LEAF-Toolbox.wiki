@@ -15,4 +15,7 @@ This WIKI page describes how SL2PD can produces the required .csv files for use 
 ##At the Matlab prompt enter >sp2lTOeeIncertitudes(Def_Base,Results)
 ##Rename the resulting 'File',[Def_Base.Name '_' Def_Base.Algorithm_Name '_' P '_0_1.csv' to indicate it produces parameter uncertainty estimates.
 #Export the input domain of the network.
-##
+##In a  clear Matlab workspace load the results.mat and inout.mat file produced by the network.  
+##At the Matlab prompt enter >domain = Input_Domain(Def_Base,Input,0:0.1:1,10)
+##Rename the resulting *domain.csv file as required.
+
