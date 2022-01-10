@@ -46,6 +46,6 @@ Output bands for products other than reflectance are related to band number of e
 | estimate of Parameter
 |} 
 
-Output bands for reflectance correspond to the original input image followed by a band indicating the date in milliseconds since January 1, 1970.  The bands in the input image will, in general, vary with collection processed.  The user is advised to check the documentation of the input image for this information.   
+Output bands for reflectance correspond to the original input image followed by a band indicating the Measurement Date in milliseconds since January 1, 1970.  The bands in the input image will, in general, vary with collection processed.  The user is advised to check the documentation of the input image for this information.   
 
 
