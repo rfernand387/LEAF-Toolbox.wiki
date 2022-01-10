@@ -3,7 +3,6 @@ Some LEAF Toolbox operations may be enhanced by using a Google Cloud Platform (G
 # Ensure that you have a Google Cloud Platform account with suitable privileges to deploy a VM (check by [[logging into GCP with your credentials | https://console.cloud.google.com/home/dashboard?project=sound-bee-252421&pli=1]])
 # Ensure that the account you log into GCP has a normal GEE account with OR  the GCP Compute Engine (will look like 171083136856-compute@developer.gserviceaccount.com) has a GEE service account.  Use the GCP [[IAM | https://cloud.google.com/iam/docs/quickstart]]  page to find the GCP compute Engine account name.
 # Create a Linux VM Instance.  [[This page describes creation of an Debian 10 instance using a machine image provided by Google with drivers for using GPUs on GCP but you can create your own small instance as LEAF Toolbox does not rely on local compute or memory| https://docs.google.com/document/d/1G9LS-WOUPG9NYauaWtp79E_sFoTQImIux-Y2v45pDlY/edit]].
-# Install a desktop interface and chrome for your instance.  This example uses Cinnamon.
 # [[If you intend to use LEAF-Toolbox with the GEE Python API install Anaconda and required packages for GEE Python A and if need be configure your service account.  | https://docs.google.com/document/d/1oDNHOXvQ8Y4_UFKRaVkxUFZCqUccHZjaqn-9jd1fbzU/edit?usp=sharing]]
 
 
