@@ -10,5 +10,6 @@ Knowledge of the LEAF script is not required in most cases.
 #[[Upload a new regression algorithm| https://github.com/rfernand387/LEAF-Toolbox/wiki/Upload a new regression algorithm]]
 
 
+#[[Configure a Linux Google Cloud VM to Run LEAF-Toolbox| https://github.com/rfernand387/LEAF-Toolbox/wiki/Configure a Linux Google Cloud VM to Run LEAF-Toolbox]]
 
 
