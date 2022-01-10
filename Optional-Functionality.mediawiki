@@ -1,7 +1,7 @@
 These functions will require some editing of the LEAF-Toolbox script in the GEE code-editor and familiarity with external software packages.
 Knowledge of the LEAF script is not required in most cases.
 
-https://github.com/rfernand387/LEAF-Toolbox/wiki/Create-a-GEE-feature-collection-to-define-the-region-of-interest-when-using-LEAF-within-the-GEE-code-editor-(ROI)
+[[https://github.com/rfernand387/LEAF-Toolbox/wiki/Create-a-GEE-feature-collection-to-define-the-region-of-interest-when-using-LEAF-within-the-GEE-code-editor-(ROI)|Create a GEE feature collection to define the region of interest when using LEAF within the GEE code editor (ROI)]]
 
 #'''Create a GEE feature collection to define the region of interest when using LEAF within the GEE code editor (ROI)'''.  Only one polygon can be processed at a time.
 ##Create a GEE feature collection of polygons for the ROI by either:
