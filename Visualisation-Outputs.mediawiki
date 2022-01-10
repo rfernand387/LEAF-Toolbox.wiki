@@ -11,10 +11,6 @@
 | Date 
 | milliseconds since 1970/01/01
 | Measurement date
-|-
-| Land Cover
-| 19 class NALCMS 2015 Legend
-| Land cover circa 2015
 |} 
  
 {| class="wikitable"
@@ -39,9 +35,13 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
  
 {| class="wikitable"
@@ -66,9 +66,13 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
  
 {| class="wikitable"
@@ -93,9 +97,13 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
  
 {| class="wikitable"
@@ -120,9 +128,13 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
  
 {| class="wikitable"
@@ -147,9 +159,13 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
  
 {| class="wikitable"
@@ -174,9 +190,13 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
  
 {| class="wikitable"
@@ -201,7 +221,11 @@
 | milliseconds since 1970/01/01
 | Measurement date
 |-
-| Land Cover
+| Partition
 | 19 class NALCMS 2015 Legend
 | Land cover circa 2015
+|-
+| Network
+| positive integer
+| Network unique ID
 |} 
