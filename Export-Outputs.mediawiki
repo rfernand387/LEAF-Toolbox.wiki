@@ -23,7 +23,7 @@ Reflectance products have all bands of the input collection followed by:
 | Measurement date
 |-
 | Quality Code
-| 0:valid else invalid
+| 0 if valid else invalid
 | Valid retrieval indicator
 |-
 | Network  
@@ -31,10 +31,14 @@ Reflectance products have all bands of the input collection followed by:
 | Unique ID of network applied to pixel
 |-
 | error'Parameter'
-| see 
+| see Below
 | standard error of estimate of Parameter
 |-
 | 'Parameter'
-| see
+| see Below
 | estimate of Parameter
 |} 
+
+The output layers for each 'Parameter' and the associated error'Parameter' share the same scaling of original units indicated below:
+
+
