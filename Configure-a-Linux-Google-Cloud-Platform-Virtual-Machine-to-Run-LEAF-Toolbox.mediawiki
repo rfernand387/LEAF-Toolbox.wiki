@@ -1,1 +1,3 @@
 Some LEAF Toolbox operations may be enhanced by using a Google Cloud Platform (GCP) Virtual Machine (VM).  This page describes how to configure a Linux VM and optionally run LEAF-Toolbox with a Google Earth Engine service account that may have increased resources allocations.
+
+# Ensure that you have a Google Cloud Platform account with suitable privileges to deploy a VM (check by [[logging into GCP with your credentials | https://console.cloud.google.com/home/dashboard?project=sound-bee-252421&pli=1[[)
