@@ -6,7 +6,13 @@ This WIKI page describes how SL2PD can produces the required .csv files for use 
 
 #Run SL2PD using the 'Single' network option so only one network is produced for each parameter and one network for the uncertainty estimate of each parameter.
 #Make sure you have access to the SL2PD code directory path.
-#In a Matlab workspace load the results.mat file produced by the network.  
-#At the Matlab prompt enter >sp2lTOee('Single',Def_Base,Results)
-#Rename the resulting 'File',[Def_Base.Name '_' Def_Base.Algorithm_Name '_' P '_0_1.csv' to specify it produces SL2
-#
+#Export the networks the produces estimates for each parameter into a single csv file:
+##In a clear Matlab workspace load the results.mat file produced by the network.  
+##At the Matlab prompt enter >sp2lTOee('Single',Def_Base,Results)
+##Rename the resulting 'File',[Def_Base.Name '_' Def_Base.Algorithm_Name '_' P '_0_1.csv' to indicate it produces parameter value estimates.
+#Export the networks the produces uncertainty estimates for each parameter into a single csv file:
+##In a clear Matlab workspace load the results.mat file produced by the network.  
+##At the Matlab prompt enter >sp2lTOeeIncertitudes(Def_Base,Results)
+##Rename the resulting 'File',[Def_Base.Name '_' Def_Base.Algorithm_Name '_' P '_0_1.csv' to indicate it produces parameter uncertainty estimates.
+#Export the input domain of the network.
+##
