@@ -2,7 +2,7 @@ This section describes how users can interact with LEAF to visualize and export 
 
 ==Visualization and Exporting Products==
 
-#'''Ensure the version of LEAF you are using has the desired algorithms.'''  The current default is the  Simplified Level 2 Prototype Processor algorithms defined in Weiss and Baret (2016).  See [[Optional Functionality|here]] to upload your own regression algorithms.
+#'''Ensure the version of LEAF you are using has the desired algorithms.'''  The current default is the  Simplified Level 2 Prototype Processor algorithms defined in Weiss and Baret (2016).  See [[here|https://github.com/rfernand387/LEAF-Toolbox/wiki/Upload%20a%20new%20regression%20algorithm]] to upload your own regression algorithms.
 
 #'''Determine your region of interest (ROI).  '''
 
