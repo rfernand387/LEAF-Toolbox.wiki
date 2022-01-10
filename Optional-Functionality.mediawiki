@@ -3,6 +3,14 @@ Knowledge of the LEAF script is not required in most cases.
 
 #[[Create a GEE feature collection to define the region of interest when using LEAF within the GEE code editor (ROI)| https://github.com/rfernand387/LEAF-Toolbox/wiki/Create-a-GEE-feature-collection-to-define-the-region-of-interest-when-using-LEAF-within-the-GEE-code-editor-(ROI)]]
 
+#[[Upload a new collection| https://github.com/rfernand387/LEAF-Toolbox/wiki/Upload a new collection]]
+
+#[[Upload images as a GEE collection| https://github.com/rfernand387/LEAF-Toolbox/wiki/Upload images as a GEE collection]]
+
+#[[Use a different partitioning layer for algorithms| https://github.com/rfernand387/LEAF-Toolbox/wiki/Use a different partitioning layer for algorithms]]
+
+#[[Upload a new regression algorithm| https://github.com/rfernand387/LEAF-Toolbox/wiki/Upload a new regression algorithm]]
+
 #'''Create a GEE feature collection to define the region of interest when using LEAF within the GEE code editor (ROI)'''.  Only one polygon can be processed at a time.
 ##Create a GEE feature collection of polygons for the ROI by either:
 ###Drawing and saving closed polygons as a new feature collection OR
