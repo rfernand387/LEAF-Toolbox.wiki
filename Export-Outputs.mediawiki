@@ -22,7 +22,7 @@ Output bands for products other than reflectance are related to band number of e
 |-
 | 2
 | Quality Code
-| 0 if valid else invalid
+| 1 if valid else invalid
 | Valid retrieval indicator
 |-
 | 3
