@@ -1,5 +1,5 @@
 =Welcome to the LEAF-Toolbox wiki!=
-
+![](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/Presentations/Picture1.png)
 Richard Fernandes,
 Canada Centre for Remote Sensing,
 Government of Canada 
