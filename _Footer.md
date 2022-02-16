@@ -9,4 +9,5 @@ Rasim Latifovic,
 Camryn MacDougall,
 Hemit Shah,
 Marie Weiss,
-Kate Harvey
+Kate Harvey,
+Lixin Sun
