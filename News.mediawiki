@@ -1,0 +1,1 @@
+*February 12, 2022: Due to a change in the ESA Sentinel 2 Processor the GEE Sentinel 2 Surface Reflectance Data after January 25, 2022 will have small bias (https://sentinels.copernicus.eu/web/sentinel/technical-guides/sentinel-2-msi/processing-baseline).  We are waiting to see how GEE updates the collection before adjusting LEAF-Toolbox scale and offset values for this data.  
