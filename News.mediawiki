@@ -2,5 +2,5 @@
 
 *February 10, 2022: The LEAF functions for product generation have been ported to encapsulated GEE Javascript functions you can call from your own GEE code: [https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-js].  
 
-*January 1, 2022: A version of the SL2P algorithm modified to account for forest clumping is now available for use with LEAF-Toolbox.  Contact richard.fernandes@canada.ca for the required parameter files as we have not completed validation.
+*January 1, 2022: A version of the SL2P algorithm modified to account for clumping (SL2P-CCRS) is now available for use with LEAF-Toolbox.  Contact richard.fernandes@canada.ca for the required parameter files as we have not completed validation.  
 
