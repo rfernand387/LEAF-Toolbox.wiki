@@ -33,7 +33,4 @@ Fernandes, R. et al., 2021, "LEAF Toolbox", Canada Centre for Remote Sensing, ht
 If you specifically derived products using the SL2P algorithm (the default currently) cite [Weiss and Baret, 2016](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf)
 
 
-Additionally cite the data providers for the input data:
-
-[Sentinel 2](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice)
-[Landsat](https://www.usgs.gov/centers/eros/data-citation)
+Additionally cite the data providers for the input data: [Sentinel 2] https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice), [Landsat](https://www.usgs.gov/centers/eros/data-citation).
