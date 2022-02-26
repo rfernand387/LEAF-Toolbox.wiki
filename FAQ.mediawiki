@@ -27,11 +27,10 @@ You must comply with the terms of use of Google Earth Engine [https://earthengin
 
 6.  How do I attribute use of leaf?
 
-If you use code or output please cite:
+If you use code or output please cite Fernandes et al., 2020.  p[
 
 
-If you specifically derived products using the SL2P algorthm (the default currently):
-
+If you specifically derived products using the SL2P algorthm (the default currently) cite Weiss and Baret, 2016.[https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf]
 
 
 Additionally cite the data providers for the input data:
