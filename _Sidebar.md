@@ -1,6 +1,6 @@
 [0. News](https://github.com/rfernand387/LEAF-Toolbox/wiki/News) 
 
-[1. Abstract](https://github.com/rfernand387/LEAF-Toolbox/wiki/Abstract)  
+[1. FAQ](https://github.com/rfernand387/LEAF-Toolbox/wiki/FAQ)  
 
 [2. Introduction](https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction)  
 
