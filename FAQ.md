@@ -4,7 +4,7 @@ LEAF stands for Landscape Evolution and Forecasting.  The toolbox was designed t
 
 **2.  Is LEAF free and open?**
 
-LEAF is distributed under MIT license to control liability and attribution. 
+Almost.  LEAF is distributed under MIT license to control liability and attribution. 
 LEAF uses Google Earth Engine.  Currently Google Earth Engine is open for most use and free for most non-profit use.
 You must comply with  [the terms of use of Google Earth Engine](https://earthengine.google.com/terms/ ).
 
