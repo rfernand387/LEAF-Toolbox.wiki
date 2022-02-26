@@ -30,10 +30,10 @@ You must comply with  [the terms of use of Google Earth Engine](https://eartheng
 If you use code or output please cite Fernandes et al., 2020.  p[
 
 
-If you specifically derived products using the SL2P algorthm (the default currently) cite Weiss and Baret, 2016.[https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf]
+If you specifically derived products using the SL2P algorthm (the default currently) cite [Weiss and Baret, 2016][https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf]
 
 
 Additionally cite the data providers for the input data:
 
-Sentinel 2: https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
-Landsat-x:  Landsat-x image courtesy of the U.S. Geological Survey
+[Sentinel 2] (https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice)
+[Landsat] (https://www.usgs.gov/centers/eros/data-citation)
