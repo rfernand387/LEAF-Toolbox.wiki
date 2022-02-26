@@ -30,5 +30,5 @@ Regression algorithms are applied to produce estimates of biophysical parameter 
 
 LEAF is open source software originally released under the Government of Canada's [[Open Government License| https://open.canada.ca/en/open-government-licence-canada]]
 
-LEAF-Toolbox Project, 2020, "LEAF Toolbox", Canada Centre for Remote Sensing, https://github.com/rfernand387/LEAF-Toolbox/wiki, DOI: 10.5281/zenodo.4321298.
+Fernandes, R. et al., 2021, "LEAF Toolbox", Canada Centre for Remote Sensing, https://github.com/rfernand387/LEAF-Toolbox/wiki, DOI: 10.5281/zenodo.4321298.
  
