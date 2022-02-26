@@ -22,7 +22,7 @@ Yes.  They are coded as GEE assets.
 
 LEAF is distributed under MIT license to control liability and attribution. 
 LEAF uses Google Earth Engine.  Currently Google Earth Engine open for most use and free for most non-profit use.
-You must comply with the terms of use of Google Earth Engine [https://earthengine.google.com/terms/].
+You must comply with  [[https://earthengine.google.com/terms/ |the terms of use of Google Earth Engine]].
 
 
 6.  How do I attribute use of leaf?
