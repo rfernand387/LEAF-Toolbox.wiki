@@ -18,7 +18,8 @@ We can provide code used for both on request.
 
 4.  Has LEAF toolbox prediction algorithms been validated?
 
-Yes. See references.
+Yes. See references.  
+We would appreciate you flag any bugs or validation results by citing them as an Issue in this github.  
 
 5.  Can I have access to the prediction algorithms for my own software?
 
