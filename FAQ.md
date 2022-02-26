@@ -16,7 +16,7 @@ LEAF is a correct implementation of SL2P ( [Weiss and Baret, 2016](https://step.
 The SNAP 'Biophysical Processor' had an incorrect implementation of the sampling used to define the calibration database (code available upon request).
 We can provide code used for both on request.
 
-**4.  Has LEAF toolbox prediction algorithms been validated?**
+**4.  Have LEAF toolbox prediction algorithms been validated?**
 
 Yes. See references.  
 We would appreciate you flag any bugs or validation results by citing them as an [Issue](https://github.com/rfernand387/LEAF-Toolbox/issues).
