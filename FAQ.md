@@ -19,17 +19,17 @@ We can provide code used for both on request.
 4.  Has LEAF toolbox prediction algorithms been validated?
 
 Yes. See references.  
-We would appreciate you flag any bugs or validation results by citing them as an Issue in this github.  
+We would appreciate you flag any bugs or validation results by citing them as an [Issue](https://github.com/rfernand387/LEAF-Toolbox/issues).
 
 5.  Can I have access to the prediction algorithms for my own software?
 
-Yes.  They use neural networks whose coefficients are coded as GEE assets.
+Yes.  They use neural networks whose coefficients are coded as GEE assets.  
 
 
 6.  How do I attribute use of leaf?
 
 Fernandes, R. et al., 2021, "LEAF Toolbox", Canada Centre for Remote Sensing, https://github.com/rfernand387/LEAF-Toolbox/wiki, DOI: 10.5281/zenodo.4321298. (full list of names in footer!)
 
-If you specifically derived products using the SL2P algorithm (the default currently) cite [Weiss and Baret, 2016](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf)
+If you derived products using the SL2P algorithm (the default currently) please cite [Weiss and Baret, 2016](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf)
 
 Additionally cite the data providers for the input data: [Sentinel 2] https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice), [Landsat](https://www.usgs.gov/centers/eros/data-citation).
