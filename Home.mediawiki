@@ -5,9 +5,9 @@ Government of Canada
 
 ==To Run LEAF==
 #[[Earth Engine with Graphical Interface| https://code.earthengine.google.com/3b894afd51befac4e4e6c022f297f4b2]]
-#Chrome Browser: https://rfernand387.users.earthengine.app/view/leaf-toolbox
-#Earth Engine using Javascript:https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-js
-#Python using Jupyter Notebook: https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-Python/Source-With-Modules
+#[[As a Chrome Browser App|  https://rfernand387.users.earthengine.app/view/leaf-toolbox]]
+#[[Earth Engine Using Javascript function call| https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-js]]
+#[[Python using Jupyter Notebook |  https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-Python/Source-With-Modules]]
 
 ==Abstract==
 
