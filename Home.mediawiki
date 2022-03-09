@@ -3,7 +3,7 @@ Richard Fernandes,
 Canada Centre for Remote Sensing,
 Government of Canada 
 
-==To Run LEAF==
+==Select One Method To Run LEAF==
 #[[Earth Engine with Graphical Interface| https://code.earthengine.google.com/3b894afd51befac4e4e6c022f297f4b2]]
 #[[As a Chrome Browser App|  https://rfernand387.users.earthengine.app/view/leaf-toolbox]]
 #[[Earth Engine Using Javascript function call| https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-js]]
