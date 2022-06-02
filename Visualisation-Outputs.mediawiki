@@ -29,7 +29,7 @@
 |-
 | Quality Code
 | binary flags
-| Bit 0:In domain, Bit 1:In range
+| Bit 0:Valid,Bit 1:Out of domain,Bit 2: our of range,Bit 3: not clear sky land, Bit 4:Interpolated
 |-
 | Date 
 | milliseconds since 1970/01/01
@@ -60,7 +60,7 @@
 |-
 | Quality Code
 | binary flags
-| Bit 0:In domain, Bit 1:In range
+| Bit 0:Valid,Bit 1:Out of domain,Bit 2: our of range,Bit 3: not clear sky land, Bit 4:Interpolated
 |-
 | Date 
 | milliseconds since 1970/01/01
@@ -122,7 +122,7 @@
 |-
 | Quality Code
 | binary flags
-| Bit 0:In domain, Bit 1:In range
+| Bit 0:Valid,Bit 1:Out of domain,Bit 2: our of range,Bit 3: not clear sky land, Bit 4:Interpolated
 |-
 | Date 
 | milliseconds since 1970/01/01
@@ -153,7 +153,7 @@
 |-
 | Quality Code
 | binary flags
-| Bit 0:In domain, Bit 1:In range
+| Bit 0:Valid,Bit 1:Out of domain,Bit 2: our of range,Bit 3: not clear sky land, Bit 4:Interpolated
 |-
 | Date 
 | milliseconds since 1970/01/01
@@ -215,7 +215,7 @@
 |-
 | Quality Code
 | binary flags
-| Bit 0:In domain, Bit 1:In range
+| Bit 0:Valid,Bit 1:Out of domain,Bit 2: our of range,Bit 3: not clear sky land, Bit 4:Interpolated
 |-
 | Date 
 | milliseconds since 1970/01/01
