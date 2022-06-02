@@ -1,3 +1,5 @@
+* June 1, 2022:  Code has been updated to use Landsat 8 collection 2 and Sentinel 2 Harmonized collections.  The latter addresses issue of offset now present after January 18, 2022 in the original Sentinel 2 surface reflectance collection.  
+
 * March 4, 2022: We are gradually updating code to use Landsat 8 collection 2.  At present GEE code using Javascript API is verified as updated.  The python code base will be updated soon.  Note that this update has only a small impact on performance due to difference in collection 1 and collection 2 processing. 
 
 * February 12, 2022: Due to a change in the ESA Sentinel 2 Processor the GEE Sentinel 2 Surface Reflectance Data after January 25, 2022 will have small bias ([https://sentinels.copernicus.eu/web/sentinel/technical-guides/sentinel-2-msi/processing-baseline]).  We are waiting to see how GEE updates the collection before adjusting LEAF-Toolbox scale and offset values for this data.  
