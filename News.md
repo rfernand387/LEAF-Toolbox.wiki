@@ -1,3 +1,8 @@
+
+* September 12, 2022:  Thanks to user feedback issues with incorrect links to GEE source code are fixed.  We now directly link to the GEE git repositories.
+
+* September 12, 2022:  All code now outputs parameters as floating point rasters in original units rather than scaling by 1000.  
+
 * July 22, 2022: Code updated to exported images have projection of first input image found.
 
 * June 1, 2022:  Code has been updated to use Landsat 8 collection 2 and Sentinel 2 Harmonized collections.  The latter addresses issue of offset now present after January 18, 2022 in the original Sentinel 2 surface reflectance collection.  
