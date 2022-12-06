@@ -15,8 +15,7 @@
 
 [Fernandes, Richard.  2019c.  LEAF Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20System%20Design.docx)
 
-[Fernandes, Richard.  202x.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests, in review]
-(https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/Validation_Reports/Validation%20of%20Simplified%20Level%202%20Prototype%20Processor%20Sentinel%202%20Fraction%20of%20Canopy%20Cover%2C%20Fraction%20of%20Absorbed%20Photosynthetically%20Active%20Radiation%20and%20Leaf%20Area%20Index%20Products%20over%20North%20American%20Forests%20.pdf)
+[Fernandes, Richard.  202x.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests, in review](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/Validation_Reports/Validation%20of%20Simplified%20Level%202%20Prototype%20Processor%20Sentinel%202%20Fraction%20of%20Canopy%20Cover%2C%20Fraction%20of%20Absorbed%20Photosynthetically%20Active%20Radiation%20and%20Leaf%20Area%20Index%20Products%20over%20North%20American%20Forests%20.pdf)
 
 [Canada Centre for Remote Sensing (CCRS) et al., 2020.  2015 Land Cover of North America at 30 meters.  ](http://www.cec.org/north-american-environmental-atlas/land-cover-30m-2015-landsat-and-rapideye/)
 
