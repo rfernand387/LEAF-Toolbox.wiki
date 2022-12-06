@@ -27,12 +27,12 @@ Output bands for products other than reflectance are related to band number of e
 |-
 | 3
 | estimate'Parameter'
-| [[original units| https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction]] 
+| [[original units * 1000| https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction]] 
 | estimate of Parameter
 |-
 | 4
 | error'Parameter'
-| [[original units| https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction]] 
+| [[original units * 1000| https://github.com/rfernand387/LEAF-Toolbox/wiki/Introduction]] 
 | standard error of estimate of Parameter
 |-
 | 5
