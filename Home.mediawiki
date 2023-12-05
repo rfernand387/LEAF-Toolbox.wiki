@@ -24,7 +24,8 @@ The products include:
 #Canopy Water Content
 #Directional Area Scattering Factor and Land Cover.
 
-The input data currently includes Google Earth Engine (GEE)Collections for Landsat 5 Thematic Mapper, Landsat 7 Enhanced Thematic Mapper Plus, Landsat 8 Operational Linear Imager and Sentinel 2A and 2B Multispectral Instrument surface reflectance including user defined collections.  Land cover consists of the North American Land Cover 2015 (30m) from the North American Land Cover Monitoring System and the Dynamic Land Cover Map for 2015 (100m) from Copernicus Global Land Service outside North America.
+The input data currently includes Google Earth Engine (GEE) Collections for Landsat 8 and Landsat 9 Operational Line 
+ Imagers, Sentinel 2A and 2B Multispectral Instrument, and NASA Harmonized Landsat surface reflectance   Land cover consists of the North American Land Cover 2015 and 2020 (30m) from the North American Land Cover Monitoring System and the Dynamic Land Cover Map for 2015 (100m) from Copernicus Global Land Service outside North America.
 
 Regression algorithms are applied to produce estimates of biophysical parameter maps given data from the selected collection together with land cover .  Individual products or composites of either inputs or outputs can be visualized or exported to a Google Drive.  Both the regression algorithms and region of interest can be modified by the user prior to execution of the Toolbox.
 
