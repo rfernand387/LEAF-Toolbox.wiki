@@ -1,7 +1,7 @@
 Outputs can be for a single input image or a mosaic where each pixel corresponds to the output based on the clear sky measurement closest to the mid-poit of the  filtered temporal interval.  Information is output via:
 
-*[[Visualisation Outputs| Visualisation]]
-*[[Export Outputs|Export to Google Drive (Google Earth Engine platform only)]]
+*[[Visualisation Outputs| Visualisation and Site Sampling]]
+*[[Export Outputs|Export Images to Google Drive (Google Earth Engine platform only)]]
 
 
 If you just want monthly composites of products over Canada:
