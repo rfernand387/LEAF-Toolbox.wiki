@@ -1,4 +1,4 @@
-The original system design for LEAF was produced without reference to specific analysis ready datasets or computing platforms ([[References | Fernandes, 2019b]].
+The original system design for LEAF was produced without reference to specific analysis ready datasets or computing platforms ([[References | Fernandes, 2019b]]).
 LEAF implements most aspects of this design  although the interface is limited to the functionality provided by the GEE server ([[References | Fernandes, 2019c]].  Considering that LEAF is now closely tied to this server this section provides a revised system design given this posterior knowledge.  
 
 ==Constraints==
