@@ -7,7 +7,7 @@ Government of Canada
 #[[Earth Engine with Graphical Interface (UPDATED)| https://code.earthengine.google.com/f765bf16f53871bfeebdf918a9771b1e]] 
 #[[As a Chrome Browser App (UPDATED)|  https://richardfernandes.users.earthengine.app/view/leaf-toolbox-sl2p]]
 #[[Earth Engine Using Javascript function call (SOON TO BE UPDATED)| https://code.earthengine.google.com/9be4c9da9e540d16f2ca2c22bc9658c1]]
-#[[Python using Jupyter Notebook (SOON TO BE UPDATED) |  https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-Python/Source-With-Modules]]
+#[[Python using Jupyter Notebook |  https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-Python/production]]
 
 ==Abstract==
 
