@@ -1,3 +1,8 @@
+* January 1, 2024:  LEAF is transitioning to production.  We have repackaged both javascript and python code in modules and use the same GEE asset links as the CCRS LEAF Production tool that is used for large area composite products (https://github.com/fqqlsun/LEAF_production).
+
+* December 1, 2023: Validation of LEAF toolbox implementation of SL2P is completed for North American forests.  Users are advised to apply bias corrections published here https://www.sciencedirect.com/science/article/abs/pii/S0034425723001517 until SL2P-CCRS is validated.
+
+* September 1, 2023:  SL2P-CCRS completed and now available for large area product mosaics at  https://github.com/fqqlsun/LEAF_production.  Users of GEE Javascript code can access it here https://code.earthengine.google.com/c60ef6ce6fa27b31cea6fdee28819637.  Be advised validation is not complete.
 
 * September 12, 2022:  Thanks to user feedback issues with incorrect links to GEE source code are fixed.  We now directly link to the GEE git repositories.
 
