@@ -8,9 +8,11 @@
 
 [4. GEE IDE Operation](https://github.com/rfernand387/LEAF-Toolbox/wiki/Operation) 
 
-[5. Outputs](https://github.com/rfernand387/LEAF-Toolbox/wiki/Outputs) 
+[5. Python API Operation](https://github.com/rfernand387/LEAF-Toolbox/wiki/PythonOperation) 
 
-[6. Optional Functionality ](https://github.com/rfernand387/LEAF-Toolbox/wiki/Optional-Functionality)  
+[6. Outputs](https://github.com/rfernand387/LEAF-Toolbox/wiki/Outputs) 
 
-[7. References ](https://github.com/rfernand387/LEAF-Toolbox/wiki/References)  
+[7. Optional Functionality ](https://github.com/rfernand387/LEAF-Toolbox/wiki/Optional-Functionality)  
+
+[8. References ](https://github.com/rfernand387/LEAF-Toolbox/wiki/References)  
 
